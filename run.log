@@ -1,0 +1,30 @@
+2026-05-02 11:52:44,090 - INFO - Job started
+2026-05-02 11:52:44,090 - INFO - Config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-02 11:52:44,092 - ERROR - Input CSV not found
+2026-05-02 11:53:25,428 - INFO - Job started
+2026-05-02 11:53:25,430 - INFO - Config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-02 11:53:27,490 - ERROR - Missing 'close' column
+2026-05-02 11:57:37,536 - INFO - Job started
+2026-05-02 11:57:37,536 - INFO - Config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-02 11:57:37,583 - ERROR - Missing 'close' column
+2026-05-02 12:00:53,025 - INFO - Job started
+2026-05-02 12:00:53,025 - INFO - Config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-02 12:00:53,053 - ERROR - Missing 'close' column
+2026-05-02 12:03:22,442 - INFO - Job started
+2026-05-02 12:03:22,442 - INFO - Config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-02 12:03:22,464 - ERROR - Columns found: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-02 12:06:23,953 - INFO - Job started
+2026-05-02 12:06:23,960 - INFO - Config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-02 12:06:23,960 - INFO - Loaded rows: 10
+2026-05-02 12:06:24,001 - INFO - Processing done
+2026-05-02 12:06:24,001 - INFO - Metrics: {'version': 'v1', 'rows_processed': 6, 'metric': 'signal_rate', 'value': 1.0, 'latency_ms': 47, 'seed': 42, 'status': 'success'}
+2026-05-02 12:06:26,055 - INFO - Job success
+2026-05-02 12:15:59,484 - INFO - Job started
+2026-05-02 12:15:59,484 - INFO - Config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-02 12:15:59,519 - ERROR - Columns found: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-02 12:18:40,969 - INFO - Job started
+2026-05-02 12:18:40,969 - INFO - Config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-02 12:18:40,984 - INFO - Loaded rows: 10000
+2026-05-02 12:18:41,025 - INFO - Processing done
+2026-05-02 12:18:41,025 - INFO - Metrics: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 56, 'seed': 42, 'status': 'success'}
+2026-05-02 12:18:41,033 - INFO - Job success
